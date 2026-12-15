@@ -1,0 +1,29 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Testes
+        run: |
+          chmod +x bin/ara813
+          ./bin/ara813 --version
+          node --test tests/*.test.ts
+      - name: Demonstração determinística
+        run: |
+          ./bin/ara813 demo
+          ./bin/ara813 analisar exemplo/roteiro-exemplo.txt
+          ./bin/ara813 pagina exemplo/roteiro-exemplo.txt --pagina 2 --saida /tmp/ara813-pagina2.svg
+      - name: Gráfico determinístico
+        run: |
+          ./bin/ara813 grafico /tmp/ara813-grafico.svg
+          diff assets/grafico.svg /tmp/ara813-grafico.svg
