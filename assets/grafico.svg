@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="715" viewBox="0 0 800 1100">
+<rect width="800" height="1100" fill="#fdfaf2"/>
+<rect x="40.0" y="40.0" width="720.0" height="439.1" fill="#ffffff" stroke="#1a1a1a" stroke-width="3"/>
+<circle cx="58.0" cy="58.0" r="12" fill="#1a1a1a"/>
+<text x="58.0" y="63.0" font-family="Verdana,sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
+<text x="54.0" y="467.1" font-family="Georgia,serif" font-size="12" font-style="italic" fill="#7a7264">Plano aberto: a cidade acorda sob neblina, sino da torre ao fundo.</text>
+<rect x="50.0" y="52.0" width="273.6" height="60.0" fill="#fdf3c8" stroke="#2b2b2b" stroke-width="2"/>
+<text x="186.8" y="78.0" font-family="Verdana,sans-serif" font-size="15" fill="#1a1a1a" text-anchor="middle">Naquela manhã, a neblina guardava</text>
+<text x="186.8" y="96.0" font-family="Verdana,sans-serif" font-size="15" fill="#1a1a1a" text-anchor="middle">um segredo.</text>
+<text x="400.0" y="275.6" font-family="Verdana,sans-serif" font-size="44" font-weight="bold" fill="#b03a2e" stroke="#2b2b2b" stroke-width="1.2" text-anchor="middle" transform="rotate(-6 400.0 259.6)">BOMM!</text>
+<rect x="40.0" y="495.1" width="352.0" height="274.4" fill="#ffffff" stroke="#1a1a1a" stroke-width="3"/>
+<circle cx="58.0" cy="513.1" r="12" fill="#1a1a1a"/>
+<text x="58.0" y="518.1" font-family="Verdana,sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+<text x="54.0" y="757.6" font-family="Georgia,serif" font-size="12" font-style="italic" fill="#7a7264">Lia aperta o cachecol e encara a ponte.</text>
+<polygon points="166.8,545.1 144.8,539.1 182.8,601.1" fill="#ffffff" stroke="#2b2b2b" stroke-width="2"/>
+<ellipse cx="152.8" cy="528.1" rx="100.8" ry="21.0" fill="#ffffff" stroke="#2b2b2b" stroke-width="2"/>
+<text x="152.8" y="533.1" font-family="Verdana,sans-serif" font-size="15" fill="#1a1a1a" text-anchor="middle">Você ouviu isso também?</text>
+<polygon points="304.0,597.1 282.0,591.1 320.0,653.1" fill="#ffffff" stroke="#2b2b2b" stroke-width="2"/>
+<ellipse cx="290.0" cy="580.1" rx="90.0" ry="21.0" fill="#ffffff" stroke="#2b2b2b" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="297.5" cy="614.1" r="5.4" fill="#ffffff" stroke="#2b2b2b" stroke-width="1.6"/>
+<circle cx="305.0" cy="627.1" r="3.8" fill="#ffffff" stroke="#2b2b2b" stroke-width="1.6"/>
+<circle cx="312.5" cy="640.1" r="2.2" fill="#ffffff" stroke="#2b2b2b" stroke-width="1.6"/>
+<text x="290.0" y="585.1" font-family="Verdana,sans-serif" font-size="15" fill="#1a1a1a" text-anchor="middle">Não era só o sino...</text>
+<rect x="408.0" y="495.1" width="352.0" height="274.4" fill="#ffffff" stroke="#1a1a1a" stroke-width="3"/>
+<circle cx="426.0" cy="513.1" r="12" fill="#1a1a1a"/>
+<text x="426.0" y="518.1" font-family="Verdana,sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
+<text x="422.0" y="742.6" font-family="Georgia,serif" font-size="12" font-style="italic" fill="#7a7264">Theo surge de bicicleta, freando na calçada</text>
+<text x="422.0" y="757.6" font-family="Georgia,serif" font-size="12" font-style="italic" fill="#7a7264">molhada.</text>
+<polygon points="545.6,545.1 523.6,539.1 561.6,601.1" fill="#ffffff" stroke="#2b2b2b" stroke-width="2"/>
+<ellipse cx="531.6" cy="528.1" rx="111.6" ry="21.0" fill="#ffffff" stroke="#2b2b2b" stroke-width="2"/>
+<text x="531.6" y="533.1" font-family="Verdana,sans-serif" font-size="15" fill="#1a1a1a" text-anchor="middle">Ouvi. E não veio da torre.</text>
+<text x="584.0" y="648.3" font-family="Verdana,sans-serif" font-size="44" font-weight="bold" fill="#b03a2e" stroke="#2b2b2b" stroke-width="1.2" text-anchor="middle" transform="rotate(-6 584.0 632.3)">SKREEE</text>
+<rect x="40.0" y="785.6" width="720.0" height="274.4" fill="#ffffff" stroke="#1a1a1a" stroke-width="3"/>
+<circle cx="58.0" cy="803.6" r="12" fill="#1a1a1a"/>
+<text x="58.0" y="808.6" font-family="Verdana,sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
+<text x="54.0" y="1048.0" font-family="Georgia,serif" font-size="12" font-style="italic" fill="#7a7264">Close: pegadas enormes e molhadas cruzam a praça.</text>
+<polygon points="195.6,835.6 173.6,829.6 211.6,891.6" fill="#ffffff" stroke="#2b2b2b" stroke-width="2"/>
+<ellipse cx="181.6" cy="818.6" rx="129.6" ry="21.0" fill="#ffffff" stroke="#2b2b2b" stroke-width="2"/>
+<text x="181.6" y="823.6" font-family="Verdana,sans-serif" font-size="15" fill="#1a1a1a" text-anchor="middle">Então a gente segue as pegadas.</text>
+<polygon points="604.4,905.6 626.4,899.6 588.4,961.6" fill="#ffffff" stroke="#2b2b2b" stroke-width="2"/>
+<ellipse cx="618.4" cy="879.6" rx="129.6" ry="30.0" fill="#ffffff" stroke="#2b2b2b" stroke-width="2"/>
+<text x="618.4" y="875.6" font-family="Verdana,sans-serif" font-size="15" fill="#1a1a1a" text-anchor="middle">Eu levo a lanterna. Você leva a</text>
+<text x="618.4" y="893.6" font-family="Verdana,sans-serif" font-size="15" fill="#1a1a1a" text-anchor="middle">coragem.</text>
+<text x="400" y="1088" font-family="Georgia,serif" font-size="13" fill="#7a7264" text-anchor="middle">— página 1 —</text>
+</svg>
